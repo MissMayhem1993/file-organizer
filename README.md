@@ -5,6 +5,11 @@ Built as a practical learning project to improve workflow efficiency and reinfor
 
 ---
 
+## Demo
+
+![File organizer demo](assets/project2_demo.png)
+
+
 ## What This Project Does
 
 * Scans a target folder
